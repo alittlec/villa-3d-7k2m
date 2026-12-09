@@ -1,0 +1,316 @@
+{
+  "rooms": [
+    {
+      "name": "Sal\u00f3n-Comedor",
+      "en": "Living & Dining Room",
+      "area_m2": 34.85,
+      "floor": "ground",
+      "wing": "day_wing",
+      "z": 1.5,
+      "pos": [
+        -2.8,
+        -3.6
+      ]
+    },
+    {
+      "name": "Acceso-Vest\u00edbulo",
+      "en": "Entrance Hall",
+      "area_m2": 10.83,
+      "floor": "ground",
+      "wing": "day_wing",
+      "z": 1.5,
+      "pos": [
+        2.0,
+        -3.4
+      ]
+    },
+    {
+      "name": "Sala de Juegos",
+      "en": "Playroom / Lounge",
+      "area_m2": 12.08,
+      "floor": "ground",
+      "wing": "day_wing",
+      "z": 1.5,
+      "pos": [
+        -5.8,
+        1.0
+      ]
+    },
+    {
+      "name": "Dorm. Invitados",
+      "en": "Guest Bedroom",
+      "area_m2": 10.18,
+      "floor": "ground",
+      "wing": "day_wing",
+      "z": 1.5,
+      "pos": [
+        -8.4,
+        -1.2
+      ]
+    },
+    {
+      "name": "Ba\u00f1o Invitados",
+      "en": "Guest Bathroom",
+      "area_m2": 3.93,
+      "floor": "ground",
+      "wing": "day_wing",
+      "z": 1.85,
+      "pos": [
+        -6.3,
+        -4.3
+      ]
+    },
+    {
+      "name": "Aseo Exterior",
+      "en": "Poolside WC",
+      "area_m2": 2.34,
+      "floor": "ground",
+      "wing": "pool_wc",
+      "z": 1.4,
+      "pos": [
+        -11.6,
+        0.8
+      ]
+    },
+    {
+      "name": "Dorm. Torre\u00f3n",
+      "en": "Tower Ground Bedroom",
+      "area_m2": 15.71,
+      "floor": "ground",
+      "wing": "tower",
+      "z": 2.2,
+      "pos": [
+        -8.8,
+        -6.1
+      ]
+    },
+    {
+      "name": "Escalera Torre\u00f3n",
+      "en": "Tower Spiral Stair",
+      "area_m2": 4.5,
+      "floor": "ground",
+      "wing": "tower",
+      "z": 2.2,
+      "pos": [
+        -10.9,
+        -4.2
+      ]
+    },
+    {
+      "name": "Estudio Torre\u00f3n",
+      "en": "Tower Upper Study (1F)",
+      "area_m2": 18.29,
+      "floor": "first",
+      "wing": "tower",
+      "z": 5.25,
+      "pos": [
+        -9.0,
+        -5.4
+      ]
+    },
+    {
+      "name": "Cocina (2023)",
+      "en": "Open-Plan Kitchen (Renovated 2023)",
+      "area_m2": 17.0,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        4.4,
+        -2.0
+      ]
+    },
+    {
+      "name": "Lavadero (Ext.)",
+      "en": "Covered Laundry Alcove",
+      "area_m2": 4.3,
+      "floor": "exterior",
+      "wing": "ensuite_ext",
+      "z": 1.5,
+      "pos": [
+        4.8,
+        -8.8
+      ]
+    },
+    {
+      "name": "Escalera Garaje",
+      "en": "Basement Stairwell",
+      "area_m2": 6.75,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        4.5,
+        -6.3
+      ]
+    },
+    {
+      "name": "Pasillo",
+      "en": "Hallway",
+      "area_m2": 8.65,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        9.3,
+        -1.5
+      ]
+    },
+    {
+      "name": "Ba\u00f1o Ni\u00f1os",
+      "en": "Kids Bathroom",
+      "area_m2": 3.84,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        7.1,
+        -3.2
+      ]
+    },
+    {
+      "name": "Downstairs Office",
+      "en": "Downstairs Office (ex-Servicio)",
+      "area_m2": 8.73,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        7.6,
+        -6.4
+      ]
+    },
+    {
+      "name": "Office En-Suite",
+      "en": "Downstairs Office En-Suite (post-2005 ext.)",
+      "area_m2": 4.2,
+      "floor": "ground",
+      "wing": "ensuite_ext",
+      "z": 1.5,
+      "pos": [
+        7.7,
+        -8.8
+      ]
+    },
+    {
+      "name": "Bedroom SE",
+      "en": "Bedroom SE (ex-Ni\u00f1os)",
+      "area_m2": 13.99,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        11.0,
+        -5.5
+      ]
+    },
+    {
+      "name": "En-Suite SE",
+      "en": "Bedroom SE En-Suite (post-2005 ext.)",
+      "area_m2": 4.5,
+      "floor": "ground",
+      "wing": "ensuite_ext",
+      "z": 1.5,
+      "pos": [
+        10.9,
+        -8.8
+      ]
+    },
+    {
+      "name": "Dormit. Principal",
+      "en": "Master Bedroom",
+      "area_m2": 14.92,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        7.9,
+        2.5
+      ]
+    },
+    {
+      "name": "Vestidor Principal",
+      "en": "Master Walk-in Closets",
+      "area_m2": 9.89,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        11.2,
+        0.8
+      ]
+    },
+    {
+      "name": "Ba\u00f1o Principal",
+      "en": "Master Bathroom",
+      "area_m2": 7.82,
+      "floor": "ground",
+      "wing": "night_wing",
+      "z": 1.5,
+      "pos": [
+        11.2,
+        3.0
+      ]
+    },
+    {
+      "name": "Terraza Acceso",
+      "en": "Main Pergola Terrace",
+      "area_m2": 35.6,
+      "floor": "exterior",
+      "wing": "terrace",
+      "z": 1.4,
+      "pos": [
+        -1.5,
+        1.5
+      ]
+    },
+    {
+      "name": "Terraza Paellero",
+      "en": "Outdoor Dining / Paellero",
+      "area_m2": 17.12,
+      "floor": "exterior",
+      "wing": "terrace",
+      "z": 1.4,
+      "pos": [
+        -7.5,
+        5.5
+      ]
+    },
+    {
+      "name": "Piscina",
+      "en": "Swimming Pool (53 m\u00b3)",
+      "area_m2": 38.7,
+      "floor": "exterior",
+      "wing": "pool",
+      "z": 1.28,
+      "pos": [
+        0.2,
+        9.0
+      ]
+    },
+    {
+      "name": "Garaje (-1)",
+      "en": "Basement Garage",
+      "area_m2": 86.0,
+      "floor": "basement",
+      "wing": "basement",
+      "z": -1.3,
+      "pos": [
+        8.5,
+        -0.5
+      ]
+    },
+    {
+      "name": "Trastero 1 & 2 (-1)",
+      "en": "Basement Storage Rooms",
+      "area_m2": 14.64,
+      "floor": "basement",
+      "wing": "basement",
+      "z": -1.3,
+      "pos": [
+        8.5,
+        -6.5
+      ]
+    }
+  ]
+}
